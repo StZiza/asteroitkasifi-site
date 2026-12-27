@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayfa taşındı – Asteroit Kâşifi</title>
+<meta name="robots" content="noindex">
+<script>
+/* Eski WordPress adreslerini yeni sayfalara yönlendirir. */
+(function () {
+  var p = location.pathname, base = '/';
+  var m = p.match(/^\/[^\/]+-site\//); if (m) base = m[0];   /* github.io test adresi */
+  var yol = decodeURIComponent(p.slice(base.length)).toLowerCase();
+  var kurallar = [
+    [/astrometrica/, 'astrometrica.html'],
+    [/halk-tabanli|halk-tabanl/, 'blog-halk-tabanli-bilim.html'],
+    [/asteroitler/, 'blog-asteroitler.html'],
+    [/bilsemduzce|bilsemd/, 'blog-bilsemduzce.html'],
+    [/kesif|keşif/, 'kesifler.html'],
+    [/kampanya|takim|takım|uakk|liste/, 'kampanyalar.html'],
+    [/blog|category|kategori|\d{4}\/\d{2}/, 'blog.html'],
+    [/hakk/, 'hakkinda.html'],
+    [/kvkk|gizlilik|privacy/, 'kvkk.html'],
+    [/ekip|team/, 'index.html#team'],
+    [/iletisim|iletişim|contact/, 'index.html#contact']
+  ];
+  var hedef = '';
+  for (var i = 0; i < kurallar.length; i++) if (kurallar[i][0].test(yol)) { hedef = kurallar[i][1]; break; }
+  window.__hedef = base + hedef;
+  if (hedef) location.replace(window.__hedef);
+  else setTimeout(function () { location.replace(window.__hedef); }, 4000);
+})();
+</script>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#05070d;color:#fff;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+h1{font-weight:200;font-size:34px;margin:0 0 10px}
+a{color:#2ABF64}
+.btn{display:inline-block;margin-top:18px;padding:10px 26px;border-radius:999px;background:#2ABF64;color:#fff;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Aradığınız sayfa taşındı</h1>
+<p>Asteroit Kâşifi'nin web sitesi yenilendi. Birkaç saniye içinde ana sayfaya yönlendirileceksiniz.</p>
+<a class="btn" href="/" onclick="this.href=window.__hedef||'/'">Ana sayfaya git</a>
+</main>
+</body>
+</html>
