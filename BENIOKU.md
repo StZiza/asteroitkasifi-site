@@ -20,4 +20,4 @@ Düz HTML site; GitHub Pages'te çalışır, sunucu veya veritabanı gerekmez.
 - E-posta listesi formu, `veri/ayarlar.js` içindeki `BULTEN_FORM_URL` doldurulunca çalışır.
 
 ## Alan adı
-`CNAME.ornek` dosyası, DNS geçişinde `CNAME` adıyla etkinleştirilecek.
+`CNAME` dosyası sitenin asteroitkasifi.com adresinden yayınlanmasını sağlar (28 Aralık 2026). Silmeyin.
