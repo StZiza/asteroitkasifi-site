@@ -14,8 +14,8 @@
     var S = {
       yakinda: ['YAKINDA', '#2ABF64', 'Başvurular ' + t(d.basvuru_acilis) + ' itibarıyla açılıyor.'],
       acik: ['BAŞVUR', '#2ABF64', 'Başvurular açık · son başvuru ' + t(d.basvuru_kapanis)],
-      yedek: ['YEDEK LİSTE', '#D89A00', 'Kontenjan doldu, yedek listeye başvurabilirsin.'],
-      dolu: ['DOLU', '#777777', 'Kontenjan ve yedek liste doldu.'],
+      yedek: ['BAŞVUR', '#2ABF64', 'Başvurular açık. Yeterli sayıda başvuru geldiğinde form kapanır.'],
+      dolu: ['KAPANDI', '#777777', 'Başvurular kapandı.'],
       kapandi: ['KAPANDI', '#777777', 'Başvurular kapandı.']
     }[d.form];
     var bar = row.querySelector('.ak-bar'), fill = row.querySelector('.ak-bar-fill'), txt = row.querySelector('.ak-bar-text'), note = row.querySelector('.ak-bar-not'), btn = row.querySelector('.ak-durum');
